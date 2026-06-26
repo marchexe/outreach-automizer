@@ -1,0 +1,7 @@
+playwright>=1.44,<2.0
+pandas>=2.2,<3.0
+pydantic[email]>=2.7,<3.0
+loguru>=0.7,<1.0
+google-auth>=2.29,<3.0
+google-auth-oauthlib>=1.2,<2.0
+google-api-python-client>=2.129,<3.0

@@ -1,0 +1,12 @@
+.venv/
+.env
+.env.*
+!.env.example
+data/
+attachments/
+logs/
+credentials.json
+token.json
+campaign_email_template.txt
+*.pyc
+__pycache__/
